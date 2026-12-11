@@ -1,16 +1,22 @@
-## Hi there 👋
+## Hi, I'm Alberth
 
-<!--
-**amatos/amatos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an infrastructure engineer by trade. By choice, I dabble in all kinds of technology.
+I think of myself as a generalist. Still, when something catches my interest, I dig into
+its minutiae.
 
-Here are some ideas to get you started:
+### Things I'm tinkering with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [**magnanix**](https://github.com/amatos/magnanix): my Nix flake for NixOS, nix-darwin
+  and home-manager. It uses the denful pattern and Determinate Nix.
+- [**ai-config**](https://github.com/amatos/ai-config): shared configuration for AI coding
+  tools, packaged as a Home Manager module
+- [**nix-orion-browser**](https://github.com/amatos/nix-orion-browser): Kagi's Orion
+  browser, packaged for NixOS as a hash-pinned Flatpak wrapper
+- [**YubiGPGToggle**](https://github.com/amatos/YubiGPGToggle): a small macOS app that
+  turns GPG signing on a YubiKey on and off
+- [**stream-deck-wow-addon**](https://github.com/amatos/stream-deck-wow-addon): a WoW
+  add-on and a macOS helper app that drive a Stream Deck
+
+### Elsewhere
+
+- [alberth.matos.cc](https://alberth.matos.cc)
